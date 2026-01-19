@@ -1,0 +1,77 @@
+:root {
+    --primary: #007aff; /* Apple Blue */
+    --bg: #000000;
+    --text: #ffffff;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    text-align: center;
+}
+
+.hidden { display: none !important; }
+
+.big-btn {
+    background-color: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 16px;
+    padding: 20px 40px;
+    font-size: 24px;
+    font-weight: bold;
+    width: 100%;
+    max-width: 300px;
+    cursor: pointer;
+    touch-action: manipulation; /* Убирает задержку тапа */
+    box-shadow: 0 4px 12px rgba(0, 122, 255, 0.4);
+    transition: transform 0.1s;
+}
+
+.big-btn:active { transform: scale(0.96); }
+
+.status {
+    margin-bottom: 30px;
+    font-size: 18px;
+    opacity: 0.8;
+}
+
+.instruction {
+    margin-top: 15px;
+    font-size: 14px;
+    color: #888;
+}
+
+video {
+    width: 100%;
+    max-width: 800px;
+    border-radius: 12px;
+    background: #111;
+}
+
+#share-link-container {
+    margin-top: 30px;
+    padding: 15px;
+    background: #1c1c1e;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 320px;
+}
+
+input {
+    width: 90%;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    margin-bottom: 10px;
+    background: #2c2c2e;
+    color: white;
+}

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>iOS Screen Share</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="streamer-view" class="hidden">
+        <div class="status" id="streamer-status">Готов к трансляции</div>
+        <button id="start-btn" class="big-btn">НАЧАТЬ ПОКАЗ</button>
+        <p class="instruction">Нажми кнопку и подтверди системный запрос</p>
+        <div id="share-link-container" class="hidden">
+            <p>Ссылка для зрителя:</p>
+            <input type="text" id="share-link" readonly>
+            <button id="copy-btn">Копировать</button>
+        </div>
+    </div>
+
+    <div id="viewer-view" class="hidden">
+        <div class="status" id="viewer-status">Ожидание подключения...</div>
+        <video id="remote-video" autoplay playsinline controls></video>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
