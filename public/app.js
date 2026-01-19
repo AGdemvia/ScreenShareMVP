@@ -1,9 +1,10 @@
 // Конфигурация
 // ВАЖНО: Замените ws://localhost:8080 на wss://ваш-сервер.com для продакшена
 // WebRTC требует HTTPS, поэтому WS тоже должен быть WSS (Secure WebSocket)
-const WS_URL = location.hostname === 'localhost' 
+
+const WS_URL = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1'
     ? 'ws://localhost:8080' 
-    : 'wss://your-websocket-server.com'; 
+    : 'wss://screensharemvp.onrender.com';
 
 const ICE_SERVERS = {
     iceServers: [
